@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body class="white-theme">
+    <section class="hero">
+        <header>
+            <nav>
+                <a href="#" class="logo">portfolio.</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="project.html" class="active">Project</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <span><i class="fa-solid fa-sun btn-mode"></i></span>
+            </nav>
+        </header>
+
+        <div class="container">
+            <div class="div-text">
+                <h4>My Projects</h4>
+                <h1>Creative Works</h1>
+                <span>Front-End Development</span>
+                <p>Here are some of the projects I have worked on. Each project helped me practice and improve my front-end skills.</p>
+            </div>
+            <div class="div-img">
+                <img src="me.jpj.jpeg" alt="">
+                <div class="social-icon">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects-section" style="background: var(--bgcolor); color: var(--textwhite); padding: 50px 0;">
+        <div style="width: 90%; margin: auto;">
+            <h2 style="text-align: center; font-size: 40px; margin-bottom: 40px; color: var(--textwhite);">My Projects</h2>
+            <div class="projects-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div class="project-card" style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+                    <i class="fas fa-cloud-sun" style="font-size: 50px; color: #23a3fe; margin-bottom: 20px;"></i>
+                    <h3 style="font-size: 24px; margin-bottom: 10px;">Weather Dashboard</h3>
+                    <p style="color: #888; margin-bottom: 10px;">HTML, CSS, JS, API</p>
+                    <p>Real-time weather & 5-day forecast with dynamic backgrounds.</p>
+                    <div style="margin-top: 20px;">
+                        <a href="#" style="color: #23a3fe; margin-right: 20px;">Live Demo →</a>
+                        <a href="#" style="color: #888;">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card" style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+                    <i class="fas fa-store" style="font-size: 50px; color: #23a3fe; margin-bottom: 20px;"></i>
+                    <h3 style="font-size: 24px; margin-bottom: 10px;">Elegant E-commerce UI</h3>
+                    <p style="color: #888; margin-bottom: 10px;">Tailwind CSS + JS</p>
+                    <p>Product gallery, dark mode, add-to-cart simulation.</p>
+                    <div style="margin-top: 20px;">
+                        <a href="#" style="color: #23a3fe; margin-right: 20px;">Preview →</a>
+                        <a href="#" style="color: #888;">Code</a>
+                    </div>
+                </div>
+                <div class="project-card" style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+                    <i class="fas fa-tasks" style="font-size: 50px; color: #23a3fe; margin-bottom: 20px;"></i>
+                    <h3 style="font-size: 24px; margin-bottom: 10px;">TaskFlow Manager</h3>
+                    <p style="color: #888; margin-bottom: 10px;">JS, LocalStorage, Bootstrap</p>
+                    <p>Add/edit tasks, dark mode, local persistence.</p>
+                    <div style="margin-top: 20px;">
+                        <a href="#" style="color: #23a3fe; margin-right: 20px;">Try Demo →</a>
+                        <a href="#" style="color: #888;">Source</a>
+                    </div>
+                </div>
+                <div class="project-card" style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+                    <i class="fab fa-wordpress" style="font-size: 50px; color: #23a3fe; margin-bottom: 20px;"></i>
+                    <h3 style="font-size: 24px; margin-bottom: 10px;">WordPress Agency</h3>
+                    <p style="color: #888; margin-bottom: 10px;">Custom theme + Elementor</p>
+                    <p>Fully responsive business site with blog & contact.</p>
+                    <div style="margin-top: 20px;">
+                        <a href="#" style="color: #23a3fe;">Visit Site →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        var btnMode = document.querySelector('.btn-mode')
+        btnMode.onclick = function(){
+            document.body.classList.toggle("white-theme")
+            btnMode.classList.toggle("fa-sun")
+            btnMode.classList.toggle("fa-moon")
+        }
+    </script>
+</body>
+</html>

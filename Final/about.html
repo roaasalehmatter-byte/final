@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+    <body class="white-theme">
+    <section class="hero">
+
+        <header>
+            <nav>
+                <a href="#" class="logo">portfolio.</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html" class="active">About</a>                   
+                    <a href="project.html">Project</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <span><i class="fa-solid fa-sun btn-mode"></i></span>
+            </nav>
+        </header>
+
+
+        <div class="container">
+        <div class="div-text">
+        <h4>Hello my name is </h4>
+        <h1>Roaa Matter</h1>
+        <span>Front-End Developer</span>
+        <p>I'M a student who started learning web development out of curiosity and passion.
+            i enjoy working with html ,css,and javascript to build simple and useful websites.
+        </p>
+        <p>i'm always trying to improve my skills and learn somthing new everyday.</p>
+        <a href="#" class="btn">Download CV</a>
+
+        </div>
+        <div class="div-img">
+        <img src="me.jpj.jpeg" alt="">
+        <div class="social-icon">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+
+        </div>
+
+
+       </div>
+
+        </div>
+    </section>
+    <script>
+        var btnMode = document.querySelector('.btn-mode')
+        btnMode.onclick = function(){
+        document.body.classList.toggle("white-theme")
+        btnMode.classList.toggle("fa-sun")
+         btnMode.classList.toggle("fa-moon")
+        }
+    </script>
+</body>
+</html>
